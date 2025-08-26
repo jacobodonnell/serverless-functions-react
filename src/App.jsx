@@ -1,5 +1,13 @@
+import Basic from "./Basic.jsx";
+import Airtable from "./Airtable.jsx";
+
 function App() {
-  return <h2>React and Serverless Functions</h2>;
+  return (
+    <>
+      <Basic />
+      <Airtable />
+    </>
+  );
 }
 
 export default App;
